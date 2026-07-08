@@ -54,13 +54,12 @@ public class ReadSheet2 {
                         breadName = word;
                     }
                 }else {
-
                     breadName = breadNameMap.get(currentSubHeading);
                 }
 
                 if(breadName == null) {
 //                    continue;
-                    breadName = currentSubHeading;
+                    breadName = split[split.length - 2];
                 }
                 productName = breadName.concat(" - ").concat(split[split.length - 1]);
 
@@ -70,6 +69,7 @@ public class ReadSheet2 {
                     continue;
                 }
                 productDataStructure.addToFinalList(breadName, productName, number);
+                breadName = null;
 
             }
             productDataStructure.printFinalList();
