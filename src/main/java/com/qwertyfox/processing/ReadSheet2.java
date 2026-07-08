@@ -46,30 +46,20 @@ public class ReadSheet2 {
                 String breadName = "";
                 String productName;
 
-                if(number == 0) {
-                    //Cases with - in subheading like Wrap Standard - open
-                    String word = "";
-                    if((word = breadNameMap.get(checkValue)) != null) {
-                        currentSubHeading = word;
-                        breadName = word;
-                    }
-                }else {
-                    breadName = breadNameMap.get(currentSubHeading);
-                }
+                breadName = breadNameMap.get(currentSubHeading);
 
-                if(breadName == null) {
-//                    continue;
+                if (breadName == null) {
                     breadName = split[split.length - 2];
                 }
+
                 productName = breadName.concat(" - ").concat(split[split.length - 1]);
 
-
-                if(number == 0 || breadName.isEmpty() || productName.isEmpty()) {
+                if (number == 0 || breadName.isEmpty() || productName.isEmpty()) {
                     // cases where word Open has 0 number cause the subheading "Wrap Standard - open" is taken as product name "open" and number as 0
+                    currentSubHeading = "";
                     continue;
                 }
                 productDataStructure.addToFinalList(breadName, productName, number);
-                breadName = null;
 
             }
             productDataStructure.printFinalList();
