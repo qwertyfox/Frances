@@ -20,7 +20,6 @@ Roti Wrap Standard:Roti
 Salad Protein Pot Standard:Protein Pot
 Salad Standard Bowl:Salad
 Salad Yoghurt Standard:Yogurt
-Toastie Breakfast Standard:Breakfast wrap
 Toastie Standard Sourdough Noisette:Sourdough
 Toastie Standard Thin Tip Top:Thin Toastie
 Turkish Standard Noisette Seeded:Turkish

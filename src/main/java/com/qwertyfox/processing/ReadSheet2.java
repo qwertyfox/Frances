@@ -22,6 +22,8 @@ public class ReadSheet2 {
 
         // load config and names
         loadBreadNameMap();
+        String wrapType = "";
+        boolean flag = false;
 
         try (InputStream inputStream = Files.newInputStream(Paths.get(path))) {
             Workbook workbook = WorkbookFactory.create(inputStream);
@@ -46,27 +48,33 @@ public class ReadSheet2 {
                 String breadName = "";
                 String productName;
 
-                if(number == 0) {
-                    //Cases with - in subheading like Wrap Standard - open
-                    String word = "";
-                    if((word = breadNameMap.get(checkValue)) != null) {
-                        currentSubHeading = word;
-                        breadName = word;
-                    }
-                }else {
+                if(checkValue.contains("- Wrap -")){
+                    // this condition already has the product name and the quantity.
+                    if(checkValue.contains("Breakfast Wrap")){
+                        String breakfastWrap = "Breakfast Wrap";
+                        productName = breakfastWrap.concat(" - ").concat(split[split.length - 1]);
+                        productDataStructure.addToFinalList(breakfastWrap, productName, number);
 
+                    }else {
+                        productName = wrapType.concat(" - ").concat(split[split.length - 1]);
+                        productDataStructure.addToFinalList(wrapType, productName, number);
+                    }
+                    continue;
+                }else {
                     breadName = breadNameMap.get(currentSubHeading);
                 }
 
-                if(breadName == null) {
-//                    continue;
-                    breadName = currentSubHeading;
+                if (breadName == null) {
+                    breadName = split[split.length - 2];
                 }
+
                 productName = breadName.concat(" - ").concat(split[split.length - 1]);
 
-
-                if(number == 0 || breadName.isEmpty() || productName.isEmpty()) {
+                if (number == 0 || breadName.isEmpty() || productName.isEmpty()) {
                     // cases where word Open has 0 number cause the subheading "Wrap Standard - open" is taken as product name "open" and number as 0
+                    currentSubHeading = "";
+                    wrapType = breadNameMap.get(checkValue);
+                    flag = false;
                     continue;
                 }
                 productDataStructure.addToFinalList(breadName, productName, number);
