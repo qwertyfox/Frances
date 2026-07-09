@@ -1,6 +1,6 @@
 
 # wraps
-Wraps:Closed Wrap,Open Wrap
+Wraps:Closed Wrap,Open Wrap,Breakfast Wrap,Gluten Free Wrap
 
 #Toasties
 #Toasties:Toastie Sourdough,Toastie Thin

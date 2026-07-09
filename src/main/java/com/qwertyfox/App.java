@@ -5,6 +5,7 @@ import com.qwertyfox.print.WriteToDoc;
 import com.qwertyfox.processing.ReadSheet;
 import com.qwertyfox.processing.ReadSheet2;
 
+@Deprecated
 public class App
 {
     public static void main( String[] args ) {

@@ -6,14 +6,14 @@ Baguette Demi Standard Lievito:Demi Baguette
 Baguette Standard Noisette:Baguette
 Box Sandwich Standard 650g Bread:Sandwich 650gm
 Box Sandwich Standard 700g Bread:Sandwich 700gm
-Box Sandwich Standard Gluten Free:Gluten Free
+Box Sandwich Standard Gluten Free:Gluten Free Sandwich
 Brioche 60g Standard: Brioche 60 gm
 Catering:Catering
 Ciabatta Standard:Ciabatta
-Cobb Standard Gum Tree:Gum Tree Cobb
+Cobb Standard Gum Tree:Multigrain Cobb
 Cobb Standard Schwobs:Schwobs Cobb
 Croissant Standard:Croissant
-Kere Kere Standard Toasties:Kere Kere Toastie
+Cheese Base Toasties:Cheezy Toastie
 Panini Standard:Panini
 Pave Standard Rustic:Pave
 Roti Wrap Standard:Roti
